@@ -160,6 +160,16 @@ Modular, decoupled architecture · security by design · least privilege · huma
 
 ---
 
+## Documentation hub / Centro de documentación
+
+[Public repository portfolio](docs/PORTFOLIO.md) · [Documentation standard](docs/DOCUMENTATION_STANDARD.md) · [Reusable README template](docs/README_TEMPLATE.md)
+
+Explore the complete public product and research catalogue, repository metadata recommendations and shared documentation standards.
+
+Consulta el catálogo completo de productos e investigación públicos, las propuestas de metadatos de repositorios y el estándar común de documentación.
+
+---
+
 ## Technology & capabilities / Tecnologías y capacidades
 
 | Area / Área | Technologies & capabilities / Tecnologías y capacidades |
