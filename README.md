@@ -1,200 +1,195 @@
 <div align="center">
 
-# Hi, I'm Eduardo Yauri 👋
+# Eduardo Yauri
 
-### Full-Stack Development · AI & Research · Automation · Enterprise Integrations · Digital Commerce
+**AI Systems & Full-Stack Engineer · Digital Transformation · Applied Research**
 
-📍 Barcelona, Spain
+Barcelona, Spain · Human Intelligence + Artificial Intelligence
 
-[🇪🇸 Español](#-español) · [🇬🇧 English](#-english)
+[Español](#español) · [English](#english)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eduardo%20Yauri-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardoyauriluna/)
-[![Website](https://img.shields.io/badge/Web-emmake.com-111111?style=flat&logo=googlechrome&logoColor=white)](https://www.emmake.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-Emmakex-181717?style=flat&logo=github&logoColor=white)](https://github.com/Emmakex)
-[![GSLHub](https://img.shields.io/badge/GSLHub-Generative%20Search%20Lab%20Hub-2563EB?style=flat&logo=github&logoColor=white)](https://github.com/gslhub)
+[Web profesional e investigación](https://eduardoyauriluna.com/) · [LinkedIn](https://www.linkedin.com/in/eduardoyauriluna/) · [Emmake](https://www.emmake.com/) · [Kairoseth](https://kairoseth.com/)
 
 </div>
 
 ---
 
-## 🇪🇸 Español
+## Español
 
 ### Sobre mí
 
-Soy **Eduardo Yauri**, desarrollador y consultor digital especializado en plataformas web, automatización, inteligencia artificial, integraciones de software y comercio electrónico.
+Soy Eduardo Yauri, desarrollador Full Stack, consultor de estrategia digital e investigador en formación. Combino ingeniería de software, inteligencia artificial aplicada y visión de negocio para construir sistemas digitales útiles, seguros, mantenibles y medibles.
 
-Combino desarrollo técnico y visión de negocio: arquitectura de aplicaciones, APIs e integraciones, automatización de procesos, e-commerce, analítica digital y construcción de productos reutilizables.
+Mi trabajo abarca desde la investigación de sistemas generativos y la integración de agentes de IA hasta plataformas empresariales, automatización, comercio electrónico, SEO/GEO y transformación digital.
 
-### ⭐ Proyectos destacados
+### Ecosistema de productos
 
-#### [GSLHub — Generative Search Lab Hub](https://github.com/gslhub)
+| Iniciativa | Propósito |
+| --- | --- |
+| [Kairoseth](https://kairoseth.com/) | Ecosistema de software, integración de agentes de IA, automatización y extensiones empresariales. |
+| [IA Empleado](https://iaempleado.com/) | Empleados y equipos de IA orientados a procesos empresariales. [Web comercial: código y documentación](https://github.com/Emmakex/ia-empleado-web). |
+| [Emmake](https://www.emmake.com/) | Consultoría, desarrollo, estrategia digital e integración tecnológica. |
+| [GSLHub](https://github.com/gslhub) | Investigación aplicada sobre descubrimiento, citación, selección y recomendación de información mediante IA generativa. |
 
-Ecosistema open-source de investigación aplicada para estudiar cómo los sistemas de IA generativa descubren, seleccionan, citan, resumen y recomiendan información digital.
+### Proyectos destacados
 
-GSLHub separa **plataforma**, **metodología científica**, **benchmarks**, **software reutilizable** y documentación para mantener trazabilidad, auditabilidad y reproducibilidad.
+#### IA, agentes y automatización
 
-**Stack:** Next.js 16 · TypeScript · React 19 · Payload CMS · MongoDB Atlas · Tailwind CSS · Node.js · GitHub Actions
+| Proyecto | Descripción |
+| --- | --- |
+| [Agent Bridge](https://github.com/Emmakex/kairoseth-agent-bridge) | Capa de ejecución e integración de agentes de IA con sistemas empresariales mediante contratos de herramientas. |
+| [Social Media Manager](https://github.com/Emmakex/social-media-manager) | Publicación social mediante MCP, OAuth oficial, aprobación humana y trazabilidad. Primer piloto de publicación de texto en LinkedIn completado. |
+| [Mail Manager](https://github.com/Emmakex/mail-manager) | Gateway multibuzón autogestionado mediante IMAP/SMTP y MCP autenticado, con revisión humana de comunicaciones comerciales. |
+| [Site Manager](https://github.com/Emmakex/Site-Manager) | Plano de control para gobernar sitios web: inspeccionar, planificar, aplicar, verificar y revertir cambios. WordPress es el primer adaptador. |
+| [Lead Assistant](https://github.com/Emmakex/lead-assistant) | Asistente conversacional de IA para captación y cualificación de leads en WordPress. |
+| [Work Manager / Gestor de Trabajo](https://github.com/Emmakex/Kairoseth-Command-Center) | Proyectos, tareas, hitos, decisiones y actividad operativa. |
 
-**Repositorios:** [Platform](https://github.com/gslhub/website) · [Research](https://github.com/gslhub/research) · [Benchmarks](https://github.com/gslhub/benchmarks) · [Software](https://github.com/gslhub/software) · [Docs](https://github.com/gslhub/docs)
+#### Integraciones y software empresarial
 
-[`@gslhub/metrics-core`](https://github.com/gslhub/software/tree/main/packages/metrics-core) implementa **AIR, CR, MCP y RCR** como métricas reutilizables, deterministas y auditables.
+| Proyecto | Descripción |
+| --- | --- |
+| [Integration Gateway](https://github.com/Emmakex/integration-gateway) | Gateway MIT para REST, SOAP/XML, webhooks firmados y procesos asíncronos. |
+| [Open Travel Platform](https://github.com/Emmakex/open-travel-platform) | Starter MIT independiente de proveedores para agencias, catálogos y reservas de viajes. |
+| [DeCA Transporte](https://github.com/Emmakex/puente-deca) | Documentación electrónica de control administrativo para transporte, conectores y API. |
+| [Puente VeriFactu](https://github.com/Emmakex/puente-verifactu) | Integración de sistemas de facturación con VERI*FACTU; candidato a release, aún no destinado a producción. |
+| [Kairoseth Product Security / CRA OS](https://github.com/Emmakex/Kairoseth-Product-Security) | Gestión de seguridad de producto, vulnerabilidades, SBOM y evidencias regulatorias; no implica certificación de cumplimiento. |
 
-#### [Open Travel Platform](https://github.com/Emmakex/open-travel-platform)
+#### WordPress, comercio electrónico y visibilidad digital
 
-Starter **MIT open source, clean-room y desacoplado de proveedores** para agencias de viajes, turoperadores y productos de reserva.
+| Proyecto | Descripción |
+| --- | --- |
+| [AI Search Optimizer](https://github.com/Emmakex/ai-search-optimizer) | Optimización para búsqueda generativa y llms.txt en WordPress/WooCommerce. |
+| [AI Transparency](https://github.com/Emmakex/AI-Transparency) | Transparencia del uso de IA en WordPress. |
+| [WooCommerce Variable Manager](https://github.com/Emmakex/woocommerce-variable-manager) | Gestión de plantillas y productos configurables en WooCommerce (beta). |
+| [PrestaShop Client Care](https://github.com/Emmakex/prestashop-client-care) | Atención al cliente, incidencias de pedidos y seguimiento de envíos (beta). |
 
-La versión **1.0.0** incluye catálogo, búsqueda y filtros, cuentas de cliente, disponibilidad, reservas, panel de operador/admin, RBAC server-side, transiciones de estado y auditoría. La arquitectura separa `TravelRepository`, `IdentityRepository`, `BookingRepository` y `OperationsRepository`, permitiendo reemplazar los adapters demo por APIs, CMS, CRM/ERP, motores de reservas o proveedores reales.
+#### Laboratorio de innovación
 
-**Stack:** Next.js 16.3.1 · React 19.2.8 · TypeScript 6 · Node.js 24 · GitHub Actions · MIT
+| Proyecto | Descripción |
+| --- | --- |
+| [Tokentiva](https://github.com/Emmakex/tokentiva) | Infraestructura B2B para operaciones de tokenización de activos reales (alpha). |
+| [AERVIGIA](https://github.com/Emmakex/aervigia-drone-detection) | Prototipo de conciencia situacional pasiva del espacio aéreo; observaciones simuladas, sin detección real en vivo. |
+| [TactiTwin](https://github.com/Emmakex/tactitwin) | Inteligencia táctica de fútbol y simulación reproducible de escenarios de partido. |
 
-**Calidad:** source-safety checks · TypeScript · production build · HTTP smoke tests · dependency audit
+### Investigación y formación
 
-[![Open Travel Platform](https://img.shields.io/badge/Open%20Travel%20Platform-v1.0.0-181717?style=for-the-badge&logo=github)](https://github.com/Emmakex/open-travel-platform)
-[![MIT](https://img.shields.io/badge/License-MIT-45d6b5?style=for-the-badge)](https://github.com/Emmakex/open-travel-platform/blob/main/LICENSE)
+Mis líneas de interés incluyen IA generativa, sistemas autónomos, transformación digital, evaluación de sistemas de información y Generative Engine Optimization (GEO).
 
-#### [Integration Gateway](https://github.com/Emmakex/integration-gateway)
+- [Identidad investigadora y web académica](https://eduardoyauriluna.com/) · [Repositorio de investigación](https://github.com/Emmakex/eduardoyauriluna-research).
+- [GSLHub](https://github.com/gslhub): [plataforma](https://github.com/gslhub/website), [metodología](https://github.com/gslhub/research), [benchmarks](https://github.com/gslhub/benchmarks), [software](https://github.com/gslhub/software) y [documentación](https://github.com/gslhub/docs).
+- [@gslhub/metrics-core](https://github.com/gslhub/software/tree/main/packages/metrics-core): implementaciones deterministas y auditables de las métricas AIR, CR, MCP y RCR.
 
-Gateway **TypeScript, MIT y orientado a integraciones empresariales** para conectar APIs REST, webhooks firmados, servicios SOAP/XML y procesos asíncronos sin acoplar el núcleo a un proveedor concreto.
+Mi formación de posgrado combina IA y Front End, transformación digital, estrategia y creatividad publicitaria, y marketing digital internacional.
 
-La versión **1.0.0** implementa webhooks HMAC-SHA256 con idempotencia y audit trail, conectores REST con clasificación de fallos y retries acotados, SOAP 1.1/1.2 con parsing XML seguro, jobs en segundo plano, dead-letter, replay y métricas operativas de referencia. La arquitectura usa puertos, adapters, services y executors explícitos para separar transporte, dominio y proveedores externos.
+### Principios de ingeniería
 
-**Stack:** Node.js 24 · TypeScript 6.0.3 · Fastify 5.10.0 · fast-xml-parser 5.10.1 · GitHub Actions · MIT
-
-**Calidad:** `npm ci` reproducible · safety scanner · 19 tests · strict TypeScript · production build · HTTP smoke suite · dependency audit
-
-[![Integration Gateway](https://img.shields.io/badge/Integration%20Gateway-v1.0.0-181717?style=for-the-badge&logo=github)](https://github.com/Emmakex/integration-gateway)
-[![MIT](https://img.shields.io/badge/License-MIT-45d6b5?style=for-the-badge)](https://github.com/Emmakex/integration-gateway/blob/main/LICENSE)
-
-### 🧩 En qué trabajo
-
-- 🤖 **IA e investigación aplicada** — sistemas generativos, GEO, evaluación, asistentes y flujos inteligentes.
-- 🔌 **APIs e integraciones** — REST, SOAP/XML, webhooks, CRM, ERP, pagos, idempotencia, retries y sistemas externos.
-- 🧠 **Backend y arquitectura** — Node.js, Fastify, Strapi, Payload CMS, PHP, Python y diseño por adapters/ports.
-- 🛒 **E-commerce** — WordPress, WooCommerce y PrestaShop con plugins, módulos e integraciones personalizadas.
-- 🌐 **Frontend** — JavaScript, TypeScript, Vue.js, React, Next.js, HTML y CSS.
-- 🗄️ **Datos** — MongoDB, MySQL, reporting, analítica y flujos gobernados de datos.
-- 📊 **Marketing tecnológico** — SEO, GEO, WPO, analítica, Google Ads y conversión.
-
-### 🛠️ Tecnologías
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=fff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=fff" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Fastify-000000?style=flat&logo=fastify&logoColor=fff" alt="Fastify" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=fff" alt="Python" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=fff" alt="PHP" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=000" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=fff" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=fff" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Payload%20CMS-000000?style=flat&logo=payloadcms&logoColor=fff" alt="Payload CMS" />
-  <img src="https://img.shields.io/badge/Strapi-4945FF?style=flat&logo=strapi&logoColor=fff" alt="Strapi" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=fff" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=fff" alt="MySQL" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=fff" alt="WordPress" />
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat&logo=woocommerce&logoColor=fff" alt="WooCommerce" />
-  <img src="https://img.shields.io/badge/PrestaShop-DF0067?style=flat&logo=prestashop&logoColor=fff" alt="PrestaShop" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=fff" alt="GitHub Actions" />
-</p>
-
-### 🤝 Colaboración
-
-Abierto a colaborar en **software, IA aplicada, automatización, integraciones empresariales, e-commerce, investigación tecnológica y transformación digital**.
-
-📫 [LinkedIn](https://www.linkedin.com/in/eduardoyauriluna/) · [emmake.com](https://www.emmake.com/) · [GitHub](https://github.com/Emmakex)
+Arquitectura modular y desacoplada · seguridad por diseño · mínimo privilegio · aprobación humana para acciones sensibles · trazabilidad · pruebas automatizadas · accesibilidad · verificación y rollback · investigación reproducible.
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### About me
 
-I'm **Eduardo Yauri**, a developer and digital consultant focused on web platforms, automation, artificial intelligence, software integrations and digital commerce.
+I'm Eduardo Yauri, a full-stack developer, digital strategy consultant and developing researcher. I combine software engineering, applied AI and business strategy to build useful, secure, maintainable and measurable digital systems.
 
-I combine technical implementation with business thinking across application architecture, APIs and integrations, process automation, e-commerce, analytics and reusable product development.
+My work spans generative AI research, agent integrations, enterprise platforms, automation, e-commerce, SEO/GEO and digital transformation.
 
-### ⭐ Featured projects
+### Product ecosystem
 
-#### [GSLHub — Generative Search Lab Hub](https://github.com/gslhub)
+| Initiative | Purpose |
+| --- | --- |
+| [Kairoseth](https://kairoseth.com/) | Software ecosystem for AI agent integrations, automation and enterprise extensions. |
+| [IA Empleado](https://iaempleado.com/) | AI employees and teams for business processes. [Public website code and documentation](https://github.com/Emmakex/ia-empleado-web). |
+| [Emmake](https://www.emmake.com/) | Consulting, software development, digital strategy and technology integration. |
+| [GSLHub](https://github.com/gslhub) | Applied research into how generative AI discovers, cites, selects and recommends information. |
 
-Open-source applied-research ecosystem for studying how generative AI systems discover, select, cite, summarize and recommend digital information.
+### Featured projects
 
-GSLHub separates the **technology platform**, **scientific methodology**, **benchmarks**, **reusable research software** and documentation for independent versioning, auditability and reproducibility.
+#### AI, agents and automation
 
-**Stack:** Next.js 16 · TypeScript · React 19 · Payload CMS · MongoDB Atlas · Tailwind CSS · Node.js · GitHub Actions
+| Project | Description |
+| --- | --- |
+| [Agent Bridge](https://github.com/Emmakex/kairoseth-agent-bridge) | AI agent execution and business-system integration through tool contracts. |
+| [Social Media Manager](https://github.com/Emmakex/social-media-manager) | MCP-controlled social publishing with official OAuth, human approval and auditability. First LinkedIn text-publishing pilot completed. |
+| [Mail Manager](https://github.com/Emmakex/mail-manager) | Self-hosted multi-mailbox IMAP/SMTP gateway with authenticated MCP and human-reviewed commercial communications. |
+| [Site Manager](https://github.com/Emmakex/Site-Manager) | Website governance control plane: inspect, plan, apply, verify and roll back. WordPress is the first adapter. |
+| [Lead Assistant](https://github.com/Emmakex/lead-assistant) | Conversational AI for lead capture and qualification in WordPress. |
+| [Work Manager](https://github.com/Emmakex/Kairoseth-Command-Center) | Project, task, milestone, decision and operational activity management. |
 
-**Repositories:** [Platform](https://github.com/gslhub/website) · [Research](https://github.com/gslhub/research) · [Benchmarks](https://github.com/gslhub/benchmarks) · [Software](https://github.com/gslhub/software) · [Docs](https://github.com/gslhub/docs)
+#### Enterprise software and integrations
 
-[`@gslhub/metrics-core`](https://github.com/gslhub/software/tree/main/packages/metrics-core) provides reusable deterministic and auditable implementations of **AIR, CR, MCP and RCR**.
+| Project | Description |
+| --- | --- |
+| [Integration Gateway](https://github.com/Emmakex/integration-gateway) | MIT-licensed gateway for REST, SOAP/XML, signed webhooks and asynchronous workflows. |
+| [Open Travel Platform](https://github.com/Emmakex/open-travel-platform) | MIT-licensed, vendor-neutral travel catalogue and booking starter. |
+| [DeCA Transporte](https://github.com/Emmakex/puente-deca) | Electronic administrative transport documentation, connectors and API. |
+| [Puente VeriFactu](https://github.com/Emmakex/puente-verifactu) | Invoicing-system integration with VERI*FACTU; release candidate, not yet intended for production. |
+| [Kairoseth Product Security / CRA OS](https://github.com/Emmakex/Kairoseth-Product-Security) | Product security, vulnerabilities, SBOM and regulatory evidence workflows; not a compliance certification. |
 
-#### [Open Travel Platform](https://github.com/Emmakex/open-travel-platform)
+#### WordPress, e-commerce and digital visibility
 
-A **clean-room, MIT-licensed and vendor-neutral** starter for travel agencies, tour operators and booking products.
+| Project | Description |
+| --- | --- |
+| [AI Search Optimizer](https://github.com/Emmakex/ai-search-optimizer) | Generative search and llms.txt optimization for WordPress/WooCommerce. |
+| [AI Transparency](https://github.com/Emmakex/AI-Transparency) | AI usage transparency for WordPress. |
+| [WooCommerce Variable Manager](https://github.com/Emmakex/woocommerce-variable-manager) | Reusable templates and configurable products for WooCommerce (beta). |
+| [PrestaShop Client Care](https://github.com/Emmakex/prestashop-client-care) | Customer support, order-related issues and shipment tracking (beta). |
 
-Version **1.0.0** includes catalogue/search, customer accounts, availability, reservations, operator/admin workflows, server-side RBAC, validated state transitions and auditing. `TravelRepository`, `IdentityRepository`, `BookingRepository` and `OperationsRepository` keep the application portable across APIs, CMSs, CRM/ERP systems, booking engines and supplier integrations.
+#### Innovation lab
 
-**Stack:** Next.js 16.3.1 · React 19.2.8 · TypeScript 6 · Node.js 24 · GitHub Actions · MIT
+| Project | Description |
+| --- | --- |
+| [Tokentiva](https://github.com/Emmakex/tokentiva) | B2B infrastructure for real-world asset tokenization operations (alpha). |
+| [AERVIGIA](https://github.com/Emmakex/aervigia-drone-detection) | Passive airspace awareness prototype; simulated observations, no live detection. |
+| [TactiTwin](https://github.com/Emmakex/tactitwin) | Football tactical intelligence and reproducible match-scenario simulation. |
 
-**Quality:** source-safety checks · TypeScript · production build · HTTP smoke tests · dependency audit
+### Research and education
 
-[![Open Travel Platform](https://img.shields.io/badge/Open%20Travel%20Platform-v1.0.0-181717?style=for-the-badge&logo=github)](https://github.com/Emmakex/open-travel-platform)
-[![MIT](https://img.shields.io/badge/License-MIT-45d6b5?style=for-the-badge)](https://github.com/Emmakex/open-travel-platform/blob/main/LICENSE)
+My research interests include generative AI, autonomous systems, digital transformation, information-system evaluation and Generative Engine Optimization (GEO).
 
-#### [Integration Gateway](https://github.com/Emmakex/integration-gateway)
+- [Research identity and academic website](https://eduardoyauriluna.com/) · [Research repository](https://github.com/Emmakex/eduardoyauriluna-research).
+- [GSLHub](https://github.com/gslhub): [platform](https://github.com/gslhub/website), [methodology](https://github.com/gslhub/research), [benchmarks](https://github.com/gslhub/benchmarks), [software](https://github.com/gslhub/software) and [documentation](https://github.com/gslhub/docs).
+- [@gslhub/metrics-core](https://github.com/gslhub/software/tree/main/packages/metrics-core): deterministic and auditable implementations of AIR, CR, MCP and RCR metrics.
 
-A **MIT-licensed, provider-neutral TypeScript integration gateway** for REST APIs, signed webhooks, SOAP/XML services and asynchronous enterprise workflows.
+My postgraduate education combines AI and front-end development, digital transformation, advertising strategy and creativity, and international digital marketing.
 
-Version **1.0.0** includes HMAC-SHA256 webhooks with idempotency and audit trail, outbound REST connectors with failure classification and bounded retries, SOAP 1.1/1.2 with safe XML parsing, background jobs, dead-letter, replay and reference operational metrics. Explicit ports, adapters, services and executors keep transport, domain logic and external providers separated.
+### Engineering principles
 
-**Stack:** Node.js 24 · TypeScript 6.0.3 · Fastify 5.10.0 · fast-xml-parser 5.10.1 · GitHub Actions · MIT
-
-**Quality:** reproducible `npm ci` · safety scanner · 19 tests · strict TypeScript · production build · HTTP smoke suite · dependency audit
-
-[![Integration Gateway](https://img.shields.io/badge/Integration%20Gateway-v1.0.0-181717?style=for-the-badge&logo=github)](https://github.com/Emmakex/integration-gateway)
-[![MIT](https://img.shields.io/badge/License-MIT-45d6b5?style=for-the-badge)](https://github.com/Emmakex/integration-gateway/blob/main/LICENSE)
-
-### 🧩 What I work on
-
-- 🤖 **AI & applied research** — generative systems, GEO, evaluation, assistants and intelligent workflows.
-- 🔌 **APIs & integrations** — REST, SOAP/XML, webhooks, CRM, ERP, payments, idempotency, retries and external systems.
-- 🧠 **Backend & architecture** — Node.js, Fastify, Strapi, Payload CMS, PHP, Python and adapter/port-based design.
-- 🛒 **E-commerce** — WordPress, WooCommerce and PrestaShop with custom plugins, modules and integrations.
-- 🌐 **Frontend** — JavaScript, TypeScript, Vue.js, React, Next.js, HTML and CSS.
-- 🗄️ **Data** — MongoDB, MySQL, reporting, analytics and governed data workflows.
-- 📊 **Technical marketing** — SEO, GEO, WPO, analytics, Google Ads and conversion optimization.
-
-### 🛠️ Tech stack
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=fff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=fff" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Fastify-000000?style=flat&logo=fastify&logoColor=fff" alt="Fastify" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=fff" alt="Python" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=fff" alt="PHP" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=000" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=fff" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=fff" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Payload%20CMS-000000?style=flat&logo=payloadcms&logoColor=fff" alt="Payload CMS" />
-  <img src="https://img.shields.io/badge/Strapi-4945FF?style=flat&logo=strapi&logoColor=fff" alt="Strapi" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=fff" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=fff" alt="MySQL" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=fff" alt="WordPress" />
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat&logo=woocommerce&logoColor=fff" alt="WooCommerce" />
-  <img src="https://img.shields.io/badge/PrestaShop-DF0067?style=flat&logo=prestashop&logoColor=fff" alt="PrestaShop" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=fff" alt="GitHub Actions" />
-</p>
-
-### 🤝 Collaboration
-
-Open to collaborating on **software, applied AI, automation, enterprise integrations, e-commerce, technology research and digital transformation**.
-
-📫 [LinkedIn](https://www.linkedin.com/in/eduardoyauriluna/) · [emmake.com](https://www.emmake.com/) · [GitHub](https://github.com/Emmakex)
+Modular, decoupled architecture · security by design · least privilege · human approval for sensitive actions · auditability · automated testing · accessibility · verification and rollback · reproducible research.
 
 ---
 
+## Technology & capabilities / Tecnologías y capacidades
+
+| Area / Área | Technologies & capabilities / Tecnologías y capacidades |
+| --- | --- |
+| AI & automation | LLMs, Model Context Protocol (MCP), AI agents, evaluation, human-in-the-loop workflows |
+| Frontend | JavaScript, TypeScript, React, Next.js, Vue.js, Angular, HTML, CSS |
+| Backend | Node.js, Fastify, Express, Python, PHP, Laravel, REST, SOAP/XML, webhooks |
+| Data & CMS | MongoDB, PostgreSQL, MySQL, Payload CMS, Strapi |
+| Commerce | WordPress, WooCommerce, PrestaShop |
+| DevOps & security | Linux, Docker, GitHub Actions, CI/CD, OAuth, RBAC, testing, dependency auditing |
+| Digital strategy | SEO, GEO, WPO, SEA, analytics, conversion optimization, digital transformation |
+
+## Collaboration / Colaboración
+
+Open to professional opportunities, B2B collaborations and applied research in AI, software engineering, enterprise integrations, automation and digital transformation.
+
+Abierto a oportunidades profesionales, colaboraciones B2B e investigación aplicada en IA, ingeniería de software, integraciones empresariales, automatización y transformación digital.
+
+[LinkedIn](https://www.linkedin.com/in/eduardoyauriluna/) · [Personal & research website](https://eduardoyauriluna.com/) · [Emmake](https://www.emmake.com/) · [Kairoseth](https://kairoseth.com/)
+
+## Repository licenses / Licencias de los repositorios
+
+This profile includes open-source projects and publicly visible proprietary projects. Public visibility does not grant permission to reuse, modify or redistribute software. Please consult the individual repository's LICENSE and third-party notices.
+
+Este perfil incluye proyectos de código abierto y proyectos propietarios con repositorios públicos. La visibilidad pública no concede derechos de reutilización, modificación o redistribución. Consulta la licencia y los avisos de terceros de cada repositorio.
+
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/View%20my%20repositories-Emmakex-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Emmakex?tab=repositories)
+[View all public repositories / Ver todos los repositorios públicos](https://github.com/Emmakex?tab=repositories)
+
+Copyright © 2026 Eduardo Yauri
 
 </div>
