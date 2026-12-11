@@ -2,7 +2,7 @@
 
 # Eduardo Yauri
 
-**AI Systems & Full-Stack Engineer · Digital Transformation · Applied Research**
+**AI Systems & Full-Stack Engineer · MCP & AI Agent Infrastructure · Applied Research**
 
 Barcelona, Spain · Human Intelligence + Artificial Intelligence
 
@@ -30,6 +30,23 @@ Mi trabajo abarca desde la investigación de sistemas generativos y la integraci
 | [IA Empleado](https://iaempleado.com/) | Empleados y equipos de IA orientados a procesos empresariales. [Web comercial: código y documentación](https://github.com/Emmakex/ia-empleado-web). |
 | [Emmake](https://www.emmake.com/) | Consultoría, desarrollo, estrategia digital e integración tecnológica. |
 | [GSLHub](https://github.com/gslhub) | Investigación aplicada sobre descubrimiento, citación, selección y recomendación de información mediante IA generativa. |
+
+### Infraestructura MCP y agentes de IA
+
+Diseño y desarrollo servidores **Model Context Protocol (MCP)** propios para conectar asistentes y agentes de IA con sistemas empresariales reales. El objetivo no es solo conversar: es proporcionar herramientas de negocio con autorización explícita, ejecución acotada y resultados verificables.
+
+| Sistema | Capacidad y madurez documentada |
+| --- | --- |
+| [Mail Manager](https://github.com/Emmakex/mail-manager) | MCP multibuzón autenticado para lectura, borradores y gestión de PDF. v0.4.0: aprobación independiente y canal comercial de envío revisado activado; envío directo por MCP deshabilitado. Entrega externa aún no verificada en la documentación de la versión. |
+| [Social Media Manager](https://github.com/Emmakex/social-media-manager) | MCP para publicación social con OAuth oficial, aprobación humana y recibos. Piloto real de publicación de texto en LinkedIn completado; multimedia y otras redes no certificadas por ese piloto. |
+| [Mobility Manager](https://github.com/Emmakex/mobility-manager) | MCP autenticado para CRM, flota e inventario: panel, consultas limitadas y cálculos; piloto remoto con ChatGPT validado. Escrituras CRM deshabilitadas. |
+| [Site Manager](https://github.com/Emmakex/Site-Manager) | Gobernanza web mediante GitHub Actions, Command Gateway y MCP de producción: descubrimiento, planificación, aplicación autorizada, verificación y rollback. |
+| [Fliparas](https://fliparas.com/) | Plataforma de viajes con integración MCP privada de catálogo en desarrollo y validación; no se afirma disponibilidad general ni escritura en catálogo. |
+| [Agent Bridge](https://github.com/Emmakex/kairoseth-agent-bridge) | Runtime de integración con adaptadores MCP y A2A, contratos de herramientas, políticas, aprobaciones y auditoría. |
+
+**Patrones de arquitectura desarrollados:** servidores MCP en TypeScript/Node.js, herramientas tipadas y validación de esquemas, transporte HTTPS autenticado, OAuth 2.0/OIDC con PKCE y MFA donde corresponde, identidad privada, permisos mínimos, separación de lectura y escritura, aprobación humana, idempotencia, reconciliación de resultados ambiguos, trazabilidad y recuperación. Despliegues autogestionados, aislamiento de servicios y CI/CD con GitHub Actions.
+
+Las capacidades varían por producto y entorno. Los pilotos y las validaciones técnicas no equivalen a certificaciones externas ni a disponibilidad comercial general.
 
 ### Proyectos destacados
 
@@ -104,6 +121,23 @@ My work spans generative AI research, agent integrations, enterprise platforms, 
 | [Emmake](https://www.emmake.com/) | Consulting, software development, digital strategy and technology integration. |
 | [GSLHub](https://github.com/gslhub) | Applied research into how generative AI discovers, cites, selects and recommends information. |
 
+### MCP infrastructure and AI agents
+
+I design and develop first-party **Model Context Protocol (MCP)** servers that connect AI assistants and agents to real business systems. The goal goes beyond conversation: bounded business tools with explicit authorization and verifiable outcomes.
+
+| System | Documented capabilities and maturity |
+| --- | --- |
+| [Mail Manager](https://github.com/Emmakex/mail-manager) | Authenticated multi-mailbox MCP for reads, drafts and PDF workflows. v0.4.0: independent approval and reviewed commercial dispatch channel activated; direct MCP sending disabled. External delivery not yet verified in the release documentation. |
+| [Social Media Manager](https://github.com/Emmakex/social-media-manager) | MCP social publishing with official OAuth, human approval and provider receipts. Live LinkedIn text-publishing pilot completed; media and other networks not certified by that pilot. |
+| [Mobility Manager](https://github.com/Emmakex/mobility-manager) | Authenticated MCP for CRM, fleet and inventory: dashboard, bounded record reads and calculations; remote ChatGPT pilot validated. CRM writes disabled. |
+| [Site Manager](https://github.com/Emmakex/Site-Manager) | Website governance through GitHub Actions, Command Gateway and production MCP: discovery, planning, authorized application, verification and rollback. |
+| [Fliparas](https://fliparas.com/) | Travel platform with private catalogue MCP integration under development and validation; no claim of general availability or catalogue writes. |
+| [Agent Bridge](https://github.com/Emmakex/kairoseth-agent-bridge) | Integration runtime with MCP and A2A adapters, tool contracts, policy enforcement, approvals and audit. |
+
+**Implemented architectural patterns:** TypeScript/Node.js MCP servers, typed tools and schema validation, authenticated HTTPS transport, OAuth 2.0/OIDC with PKCE and MFA where applicable, private identity, least privilege, read/write separation, human approval, idempotency, ambiguous-outcome reconciliation, auditability and recovery. Self-hosted deployments, service isolation and GitHub Actions CI/CD.
+
+Capabilities vary by product and environment. Pilots and technical validations do not constitute external certifications or general commercial availability.
+
 ### Featured projects
 
 #### AI, agents and automation
@@ -174,12 +208,14 @@ Consulta el catálogo completo de productos e investigación públicos, las prop
 
 | Area / Área | Technologies & capabilities / Tecnologías y capacidades |
 | --- | --- |
-| AI & automation | LLMs, Model Context Protocol (MCP), AI agents, evaluation, human-in-the-loop workflows |
+| AI & automation | LLMs, AI agents, Model Context Protocol (MCP) servers and tools, A2A adapters, tool contracts, evaluation, human-in-the-loop workflows |
+| MCP & enterprise connectivity | Official MCP SDK, TypeScript, authenticated remote tool gateways, REST, IMAP/SMTP, Google Sheets, LinkedIn API, WordPress adapters |
+| Identity & execution governance | OAuth 2.0, OIDC, PKCE, MFA/TOTP, Keycloak, scoped authorization, read/write isolation, approval-bound execution, idempotency, audit and reconciliation |
 | Frontend | JavaScript, TypeScript, React, Next.js, Vue.js, Angular, HTML, CSS |
 | Backend | Node.js, Fastify, Express, Python, PHP, Laravel, REST, SOAP/XML, webhooks |
 | Data & CMS | MongoDB, PostgreSQL, MySQL, Payload CMS, Strapi |
 | Commerce | WordPress, WooCommerce, PrestaShop |
-| DevOps & security | Linux, Docker, GitHub Actions, CI/CD, OAuth, RBAC, testing, dependency auditing |
+| DevOps & security | Linux, Docker, systemd, Caddy, self-hosted runtimes, GitHub Actions / Command Gateway, CI/CD, TLS, RBAC, testing, dependency auditing |
 | Digital strategy | SEO, GEO, WPO, SEA, analytics, conversion optimization, digital transformation |
 
 ## Collaboration / Colaboración
