@@ -1,8 +1,8 @@
 # Public repository portfolio / Catálogo de repositorios públicos
 
-**Inventory date:** 2026-12-04 · **Owner:** Eduardo Yauri
+**Inventory date:** 2026-12-11 (MCP section refreshed; other entries retain the December 4 inventory) · **Owner:** Eduardo Yauri
 
-This catalogue indexes 25 product/research repositories; descriptions and topics are recommendations, not confirmed GitHub metadata changes. Public repositories can be proprietary. Consult each project's current README and LICENSE for exact scope and rights. / Las descripciones y etiquetas son propuestas de metadatos, no cambios ya aplicados.
+This catalogue indexes 26 product/research repositories; descriptions and topics are recommendations, not confirmed GitHub metadata changes. Public repositories can be proprietary. Consult each project's current README and LICENSE for exact scope and rights. / Las descripciones y etiquetas son propuestas de metadatos, no cambios ya aplicados.
 
 ## AI, agents and automation / IA, agentes y automatización
 
@@ -10,10 +10,25 @@ This catalogue indexes 25 product/research repositories; descriptions and topics
 | --- | --- | --- |
 | [Agent Bridge](https://github.com/Emmakex/kairoseth-agent-bridge) | AI agent execution and business-system integration runtime. | `ai-agents` `mcp` `enterprise-integration` `tool-calling` `automation` |
 | [Social Media Manager](https://github.com/Emmakex/social-media-manager) | Self-hosted social publishing with MCP, official OAuth and human approval. | `mcp` `linkedin` `oauth` `social-media` `automation` `self-hosted` |
-| [Mail Manager](https://github.com/Emmakex/mail-manager) | Self-hosted multi-mailbox gateway with IMAP, SMTP and human-reviewed MCP workflows. | `mcp` `email` `imap` `smtp` `crm` `self-hosted` |
+| [Mail Manager](https://github.com/Emmakex/mail-manager) | Authenticated multi-mailbox MCP, PDF workflows, independent approval and reviewed commercial dispatch. | `mcp` `email` `imap` `smtp` `crm` `oauth` `self-hosted` |
+| [Mobility Manager](https://github.com/Emmakex/mobility-manager) | AI-assisted mobility CRM with authenticated MCP, bounded reads and calculations; writes disabled. | `mcp` `crm` `fleet-management` `oauth` `typescript` `google-sheets` `self-hosted` |
 | [Site Manager](https://github.com/Emmakex/Site-Manager) | Platform-neutral website governance with controlled changes, verification and rollback. | `wordpress` `mcp` `website-management` `governance` `automation` |
 | [Lead Assistant](https://github.com/Emmakex/lead-assistant) | Conversational AI assistant for qualified lead capture in WordPress. | `wordpress` `ai-chatbot` `lead-generation` `ai-assistant` |
 | [Work Manager](https://github.com/Emmakex/Kairoseth-Command-Center) | Standalone work management for projects, tasks, milestones and decisions. | `project-management` `task-management` `workflow` `rbac` |
+
+## MCP capability portfolio / Catálogo de capacidades MCP
+
+See the bilingual [MCP infrastructure overview](../README.md#infraestructura-mcp-y-agentes-de-ia) in the profile README for documented maturity and limitations. / Consulta el resumen bilingüe del perfil para conocer la madurez documentada y los límites.
+
+| Public project / Proyecto público | Documented milestone / Hito documentado |
+| --- | --- |
+| [Agent Bridge](https://github.com/Emmakex/kairoseth-agent-bridge) | MCP and A2A protocol adapters, normalized tools and execution policies / Adaptadores MCP y A2A, herramientas normalizadas y políticas de ejecución. |
+| [Mail Manager](https://github.com/Emmakex/mail-manager) | v0.4.0, authenticated reads and drafts, PDF workflows and reviewed dispatch channel; direct MCP sending disabled / Lectura y borradores autenticados, PDF y canal de envío revisado; envío directo MCP deshabilitado. |
+| [Social Media Manager](https://github.com/Emmakex/social-media-manager) | End-to-end LinkedIn text pilot, official OAuth and provider receipt / Piloto integral de texto en LinkedIn, OAuth oficial y recibo del proveedor. |
+| [Mobility Manager](https://github.com/Emmakex/mobility-manager) | Authenticated remote ChatGPT pilot, dashboard, limited record reads and calculations; writes disabled / Piloto remoto autenticado con ChatGPT, panel, consultas limitadas y cálculos; escrituras deshabilitadas. |
+| [Site Manager](https://github.com/Emmakex/Site-Manager) | GitHub Command Gateway and production MCP for governed WordPress operations / Command Gateway de GitHub y MCP de producción para operaciones WordPress gobernadas. |
+
+[Fliparas](https://fliparas.com/) is a private product with catalogue MCP integration under development and validation; its private source repository is intentionally excluded from this public inventory. / Fliparas es un producto privado con integración MCP de catálogo en desarrollo y validación; su repositorio privado queda fuera de este catálogo público.
 
 ## Enterprise integrations / Integraciones empresariales
 
